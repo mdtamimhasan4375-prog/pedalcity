@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bicycle Rental & Guided City Tours in Dhaka — PedalCity</title><meta name="description" content="Rent city bikes, e-bikes, road bikes and kids bikes by the hour or day from six Dhaka stations, or join a guided heritage, sunrise and night ride.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚲</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+<div class="topbar"><div class="wrap"><span>🚲 6 stations across Dhaka · Helmets, locks & lights always free</span><span class="hide-s">Hotline <a href="tel:+8801700000000">+880 1700-000000</a> · <a href="mailto:hello@pedalcity.com.bd">hello@pedalcity.com.bd</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">🚲</span><span>PedalCity<small>BIKE RENTAL · TOURS · DHAKA</small></span></a>
+<nav class="main">
+<a href="index.html" data-nav="home">Home</a><a href="bikes.html" data-nav="bikes">Bikes</a><a href="tours.html" data-nav="tours">Guided tours</a><a href="stations.html" data-nav="stations">Stations</a><a href="booking.html" data-nav="booking">Book now</a><a href="about.html" data-nav="about">About</a><a href="faq.html" data-nav="faq">FAQ</a><a href="contact.html" data-nav="contact">Contact</a>
+</nav>
+<div class="nav-actions"><button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark or light theme">🌙</button><span id="authBox" style="display:flex;gap:9px"></span><button class="icon-btn burger" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+
+<div class="hero"><div class="hero-bg"><img src="images/hero.jpg" alt="Group of cyclists riding together on a tree-lined city street"></div>
+<div class="wrap hero-inner"><div>
+<span class="eyebrow">★ 4.9 · 96,000+ rides completed</span>
+<h1>Dhaka is better<br>on <span>two wheels.</span></h1>
+<p class="lead">Rent a city cruiser, e-bike, road bike or kids bike by the hour, day or week from six stations — or let our guides show you Old Dhaka, Hatirjheel at sunrise and the city lights at night.</p>
+<div class="hero-stats"><div><b>210+</b><span>bikes in the fleet</span></div><div><b>6</b><span>Dhaka stations</span></div><div><b>৳50</b><span>rides from, per hour</span></div><div><b>4.9 / 5</b><span>rider rating</span></div></div>
+</div>
+<form class="book-card" id="heroBook"><h2>Book your bike</h2><p class="sub">Honest pricing — hours never cost more than the full-day rate. Free cancellation up to 3 hours before.</p>
+<div class="field"><label for="bkBike">Bike</label><select id="bkBike"></select></div>
+<div class="grid2"><div class="field"><label for="bkDuration">Duration</label><select id="bkDuration"><option value="1h">1 hour</option><option value="2h">2 hours</option><option value="half">Half day (4h)</option><option value="day" selected>Full day</option><option value="3day">3 days · 15% off</option><option value="week">Full week</option></select></div>
+<div class="field"><label for="bkQty">Bikes</label><select id="bkQty"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option></select></div></div>
+<div class="grid2"><div class="field"><label for="bkStation">Pickup station</label><select id="bkStation"></select></div>
+<div class="field"><label for="bkDate">Date</label><input type="date" id="bkDate"></div></div>
+<div class="estimate"><div><span>Your total</span><span id="estMeta"></span></div><b id="estPrice">৳0</b></div>
+<button class="btn lime" type="submit" style="width:100%">Continue booking →</button>
+<p style="text-align:center;color:var(--muted);font-size:.85rem;margin-top:11px">Helmet, lock & lights free · one-way return between stations</p>
+</form></div></div>
+
+<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">How it works</span><h2>Rolling in four easy steps</h2><p>No queues, no haggling, no mystery deposits.</p></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Pick your bike & size</h3><p>City, electric, road, mountain, folding or kids — with a size finder so the frame actually fits you.</p></div>
+<div class="step"><div class="num">2</div><h3>Book & pay your way</h3><p>bKash, Nagad, card or cash at the station. Promo codes and PedalPoints on every booking.</p></div>
+<div class="step"><div class="num">3</div><h3>Collect in minutes</h3><p>Bring photo ID, leave the refundable deposit, and we size your saddle and helmet before you roll.</p></div>
+<div class="step"><div class="num">4</div><h3>Ride & return anywhere</h3><p>Return to any of our six stations. Deposit back in full, points in your account, legs happily tired.</p></div>
+</div></div></section>
+
+<section style="background:var(--surface)"><div class="wrap"><div class="split">
+<img class="rounded" src="images/shop.jpg" alt="Bicycles ready for rent at the PedalCity workshop">
+<div><span class="eyebrow">Why PedalCity</span><h2 style="font-size:2.1rem;letter-spacing:-.02em;margin:14px 0 10px">A real bike shop, not a rack of rentals</h2>
+<p style="color:var(--muted)">Every PedalCity bike is serviced by our own mechanics after every rental — brakes checked, chain oiled, tyres pumped, battery charged. If anything goes wrong on the road, we come to you.</p>
+<ul class="check-list">
+<li><span class="tick">✓</span><span><b>Serviced after every ride.</b> A 21-point check before your bike is handed over, every single time.</span></li>
+<li><span class="tick">✓</span><span><b>Roadside rescue included.</b> Breakdown anywhere in our station zones and a mechanic reaches you, usually within 30 minutes.</span></li>
+<li><span class="tick">✓</span><span><b>Honest hourly pricing.</b> Hour packages that automatically cap at the day rate — you never overpay for five hours.</span></li>
+<li><span class="tick">✓</span><span><b>Family ready.</b> Balance bikes to tandems, child seats, picnic baskets and guides who ride at kid pace.</span></li>
+</ul><a class="btn" href="about.html">Meet the team</a></div></div></div></section>
+
+<section><div class="wrap"><div class="sec-head"><span class="eyebrow">The fleet</span><h2>A bike for every Dhaka day</h2><p>From a ৳50-an-hour balance bike for your toddler to a full-carbon racer for the 300 Feet Road.</p></div>
+<div class="cards" id="homeBikes"></div>
+<div style="text-align:center;margin-top:34px"><a class="btn" href="bikes.html">See all 16 bikes & prices</a></div></div></section>
+
+<section id="size-finder" style="background:var(--surface)"><div class="wrap"><div class="split">
+<div><span class="eyebrow">Frame size finder</span><h2 style="font-size:2.1rem;letter-spacing:-.02em;margin:14px 0 10px">The right size changes everything</h2>
+<p style="color:var(--muted)">Slide to your height and we will tell you your frame size and the PedalCity bike we would hand you. At the station we fine-tune saddle and handlebar height free.</p>
+<div class="panel" style="margin-top:24px"><div class="field" style="margin:0"><label for="heightRange">Your height: <span id="heightVal"></span></label><input type="range" id="heightRange" min="90" max="200" value="168"></div>
+<div class="size-result" id="sizeResult"></div></div></div>
+<img class="rounded" src="images/rider-smile.jpg" alt="Happy cyclist looking back over her shoulder on a city path">
+</div></div></section>
+
+<section><div class="wrap"><div class="sec-head"><span class="eyebrow">Guided tours</span><h2>See Dhaka with people who love it</h2><p>Heritage lanes, sunrise lakes and night avenues — bike, helmet, water and guide always included.</p></div>
+<div class="cards" id="homeTours"></div>
+<div style="text-align:center;margin-top:34px"><a class="btn" href="tours.html">All 8 guided tours</a></div></div></section>
+
+<section style="background:var(--surface)"><div class="wrap"><div class="sec-head"><span class="eyebrow">Stations</span><h2>Six stations, one-way returns</h2><p>Pick up in Dhanmondi, return in Gulshan. Every station has a repair desk and free water refill.</p></div>
+<div class="steps" id="homeStations"></div></div></section>
+
+<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">Rider stories</span><h2>96,000 rides and counting</h2></div>
+<div class="cards" id="homeReviews"></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="sec-head"><span class="eyebrow">Your guides</span><h2>Faces you will ride with</h2></div>
+<div class="steps" id="homeGuides"></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="cta-band"><div><h2>First ride with PedalCity?</h2><p>Use code <b>PEDAL10</b> for 10% off any rental or tour — students save 25% with <b>STUDENT25</b>.</p></div><a class="btn lime" href="booking.html">Book my ride</a></div></div></section>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">🚲</span><span>PedalCity<small style="color:#b9d3ab">BIKE RENTAL · TOURS · DHAKA</small></span></a>
+<p style="margin-top:16px;font-size:.93rem">Dhaka's friendliest bicycle rental and guided city tours — 210+ bikes, six stations, honest hourly pricing and guides who know every lane.</p>
+<form class="news-row news-form"><input type="email" aria-label="Email for weekend ride ideas" placeholder="Email for weekend rides" autocomplete="email"><button class="btn small lime" type="submit">Join</button></form></div>
+<div><h4>Ride</h4><a href="bikes.html">All bikes & prices</a><a href="tours.html">Guided city tours</a><a href="stations.html">Pickup stations</a><a href="booking.html">Book a bike or tour</a><a href="index.html#size-finder">Frame size finder</a></div>
+<div><h4>Company</h4><a href="about.html">About PedalCity</a><a href="about.html#guides">Our guides</a><a href="faq.html">Questions & answers</a><a href="contact.html">Contact & support</a><a href="dashboard.html">My bookings</a></div>
+<div><h4>Support</h4><a href="tel:+8801700000000">+880 1700-000000 (6 AM–10 PM)</a><a href="mailto:hello@pedalcity.com.bd">hello@pedalcity.com.bd</a><a href="contact.html">Dhanmondi Lake Station, Road 27, Dhaka 1209</a><a href="faq.html">Cancellation policy</a><a href="login.html">Log in</a></div>
+</div><div class="foot-bottom"><span>© <span id="year">2026</span> PedalCity Ltd. Helmets, locks & lights included with every rental.</span><span>Pay by bKash · Nagad · card · cash</span></div></div></footer>
+<script src="app.js"></script></body></html>

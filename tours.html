@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guided City Tours by Bicycle — PedalCity Dhaka</title><meta name="description" content="Old Dhaka heritage, Hatirjheel sunrise, Buriganga riverside, Purbachal adventure and night rides with local guides.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚲</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="tours">
+<div class="topbar"><div class="wrap"><span>🚲 6 stations across Dhaka · Helmets, locks & lights always free</span><span class="hide-s">Hotline <a href="tel:+8801700000000">+880 1700-000000</a> · <a href="mailto:hello@pedalcity.com.bd">hello@pedalcity.com.bd</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">🚲</span><span>PedalCity<small>BIKE RENTAL · TOURS · DHAKA</small></span></a>
+<nav class="main">
+<a href="index.html" data-nav="home">Home</a><a href="bikes.html" data-nav="bikes">Bikes</a><a href="tours.html" data-nav="tours">Guided tours</a><a href="stations.html" data-nav="stations">Stations</a><a href="booking.html" data-nav="booking">Book now</a><a href="about.html" data-nav="about">About</a><a href="faq.html" data-nav="faq">FAQ</a><a href="contact.html" data-nav="contact">Contact</a>
+</nav>
+<div class="nav-actions"><button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark or light theme">🌙</button><span id="authBox" style="display:flex;gap:9px"></span><button class="icon-btn burger" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+
+<div class="page-hero"><div class="wrap"><span class="eyebrow">Guided tours</span><h1>Dhaka, guided by bike</h1><p>Eight small-group rides led by local guides who know the lanes, the stories and the best cha stops. Bike, helmet, water and guide included in every price.</p></div></div>
+<section><div class="wrap">
+<div class="chips" id="levelChips"></div>
+<div class="toolbar">
+<div class="field" style="flex:2"><label for="tourSearch">Search tours & stops</label><input id="tourSearch" placeholder="Try “Old Dhaka”, “sunrise”, “river”…"></div>
+<div class="field"><label for="tourSort">Sort by</label><select id="tourSort"><option value="rating">Highest rated</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="distance">Longest distance</option></select></div>
+</div>
+<p class="meta" id="tourCount" style="margin-bottom:18px"></p>
+<div class="cards" id="tourGrid"></div>
+</div></section>
+<section style="background:var(--surface)"><div class="wrap"><div class="split">
+<div><span class="eyebrow">Ride planner</span><h2 style="font-size:2.1rem;letter-spacing:-.02em;margin:14px 0 10px">How far will you go?</h2>
+<p style="color:var(--muted)">Pick a pace and a time budget — we will estimate your distance, calories and the tour that fits you best.</p>
+<div class="panel" style="margin-top:24px">
+<div class="field"><label for="paceSel">Your pace</label><select id="paceSel"><option value="10">Gentle sightseeing · 10 km/h</option><option value="14" selected>Steady city riding · 14 km/h</option><option value="20">Brisk fitness ride · 20 km/h</option><option value="27">Road training · 27 km/h</option></select></div>
+<div class="field"><label for="minsRange">Time available: <span id="minsVal"></span></label><input type="range" id="minsRange" min="30" max="300" step="15" value="120"></div>
+<div class="size-result" id="planResult"></div></div></div>
+<img class="rounded" src="images/park-path.jpg" alt="Cyclist riding a shaded park path in Dhaka">
+</div></div></section>
+<section><div class="wrap"><div class="cta-band"><div><h2>Riding with a group?</h2><p>Groups of 8+ get a private guide, custom route and group pricing — schools, offices and wedding parties welcome.</p></div><a class="btn lime" href="contact.html">Plan a group ride</a></div></div></section>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">🚲</span><span>PedalCity<small style="color:#b9d3ab">BIKE RENTAL · TOURS · DHAKA</small></span></a>
+<p style="margin-top:16px;font-size:.93rem">Dhaka's friendliest bicycle rental and guided city tours — 210+ bikes, six stations, honest hourly pricing and guides who know every lane.</p>
+<form class="news-row news-form"><input type="email" aria-label="Email for weekend ride ideas" placeholder="Email for weekend rides" autocomplete="email"><button class="btn small lime" type="submit">Join</button></form></div>
+<div><h4>Ride</h4><a href="bikes.html">All bikes & prices</a><a href="tours.html">Guided city tours</a><a href="stations.html">Pickup stations</a><a href="booking.html">Book a bike or tour</a><a href="index.html#size-finder">Frame size finder</a></div>
+<div><h4>Company</h4><a href="about.html">About PedalCity</a><a href="about.html#guides">Our guides</a><a href="faq.html">Questions & answers</a><a href="contact.html">Contact & support</a><a href="dashboard.html">My bookings</a></div>
+<div><h4>Support</h4><a href="tel:+8801700000000">+880 1700-000000 (6 AM–10 PM)</a><a href="mailto:hello@pedalcity.com.bd">hello@pedalcity.com.bd</a><a href="contact.html">Dhanmondi Lake Station, Road 27, Dhaka 1209</a><a href="faq.html">Cancellation policy</a><a href="login.html">Log in</a></div>
+</div><div class="foot-bottom"><span>© <span id="year">2026</span> PedalCity Ltd. Helmets, locks & lights included with every rental.</span><span>Pay by bKash · Nagad · card · cash</span></div></div></footer>
+<script src="app.js"></script></body></html>
